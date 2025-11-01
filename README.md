@@ -1,16 +1,82 @@
-# React + Vite
+🛍️ React E-Commerce Project (Fake Store)
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+This project is a complete e-commerce web app built with React using the public Platzi Fake Store API
+.
+It covers key real-world concepts like authentication with JWT, refresh tokens, pagination, React Query, state management with Zustand, and much more.
 
-Currently, two official plugins are available:
+🚀 Tech Stack & Libraries
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+⚛️ React (Vite) — Fast and modern setup
 
-## React Compiler
+🎨 Material UI + Tailwind CSS — Responsive and clean UI
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+🔐 JWT / Access / Refresh Tokens — Secure authentication
 
-## Expanding the ESLint configuration
+🍪 js-cookie + jose — Token handling and decoding
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+💾 Zustand — Lightweight state management
+
+📡 Axios — API requests and interceptors
+
+🔄 React Query — Data fetching and caching
+
+🧭 React Router — Client-side routing
+
+🧾 React Hook Form + Zod — Form handling and validation
+
+🍞 React Toastify — Toast notifications
+
+💡 Features
+
+User authentication (login / signup) with JWT
+
+Secure cookie storage for tokens
+
+Automatic refresh token handling
+
+Product listing with pagination
+
+Skeleton loading for improved UX
+
+Product categories and detail pages
+
+User dashboard with protected routes
+
+Deployment on Vercel
+
+📁 Project Structure
+src/
+ ┣ components/
+ ┣ pages/
+ ┣ hooks/
+ ┣ store/
+ ┣ utils/
+ ┣ services/
+ ┗ main.jsx
+
+⚙️ Getting Started
+# Install dependencies
+npm install
+
+# Run the project
+npm run dev
+
+
+Then open your browser at
+👉 http://localhost:5173
+
+🌐 Useful Links
+
+🔗 API Source: Platzi Fake Store API
+
+🎥 Full video tutorial: YouTube - Webioo
+
+💻 Project & Source: sourceyub.ir
+
+🌍 Web design platform: webioo.ir
+
+👨‍💻 About This Project
+
+This is an educational React project created by Webioo
+.
+It demonstrates how to build a fully functional e-commerce web app with authentication, data fetching, pagination, and UI management using modern React tools.
